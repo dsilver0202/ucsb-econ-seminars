@@ -485,6 +485,21 @@
   "content_hash": "e6c368153fd2e483"
  },
  {
+  "url": "https://econ.ucsb.edu/events/all/2026/advancement-candidacy-presentation-legal-structure-and-firm-productivity-evidence",
+  "title": "Advancement to Candidacy Presentation: “Legal Structure and Firm Productivity: Evidence from China’s VAT Reform”, Yu Xu, University of California, Santa Barbara",
+  "start_utc": "2026-11-30T18:00:00Z",
+  "series": "GRADUATE",
+  "location": "North Hall 2212",
+  "speaker": "Yu Xu, University of California, Santa Barbara",
+  "talk_title": "“Legal Structure and Firm Productivity: Evidence from China’s VAT Reform”",
+  "hosted_by": [],
+  "bio": "Yu Xu is a Ph.D. student in Economics at the University of California, Santa Barbara, specializing in Applied Microeconomics. Specifically, his research interests include firm development and networks, organizational economics, and public finance. Currently, his research focuses on how China's value-added tax (VAT) reforms affect firm organizational structures and firm growth. Prior to joining UCSB, he earned a B.A. in Economics from Chongqing Technology and Business University and an M.A. in Economics with Distinction from Central European University.",
+  "abstract": "Firms under one owner operate through many legal entities. We study whether the way a firm organizes its activities into legal entities affects its productivity. China’s business tax fell on every sale between two legal entities, including sales within a group, and so penalized running services in entities of their own; its replacement by a value added tax removed this penalty. Using data on 793 listed manufacturing groups and every entity they control, we find that the reform led groups to add entities in the reformed services, mostly in R&D, information technology and design: the reform accounts for four in five of the entities they added in these services in 2014–17. Groups that added their first such entity became more productive than groups that expanded only in manufacturing: within three years, their TFP rose by about 11% and their value added per worker by a similar amount. The gain came with new capabilities and new products, largely in fields new to the groups and linked to the new entities. Keywords: legal entities, business groups, business tax, turnover taxes, productivity, new products JEL Classification Codes: D24, H25, L22, L23, L25, O14",
+  "minutes": 90,
+  "seq": 0,
+  "content_hash": "b79e21f4501f5e8e"
+ },
+ {
   "url": "https://econ.ucsb.edu/events/all/2026/advancement-candidacy-presentation-business-tax-vat-firm-boundaries-business-groups",
   "title": "Advancement to Candidacy Presentation: “From Business Tax to VAT: Firm Boundaries in Business Groups”, Yu Xu, University of California, Santa Barbara",
   "start_utc": "2026-11-30T18:00:00Z",
@@ -501,18 +516,18 @@
  },
  {
   "url": "https://econ.ucsb.edu/events/all/2026/advancement-candidacy-presentation-candidate-ai-assistance-job-interviews-recruiter",
-  "title": "Advancement to Candidacy Presentation: “Candidate AI Assistance in Job Interviews: Recruiter Judgment and Matching Quality”, Xinlu Zhao, University of California, Santa Barbara",
+  "title": "Advancement to Candidacy Presentation: “Candidate AI Assistance in Job Interviews: Recruiter Judgment and Hiring Recommendations”, Xinlu Zhao, University of California, Santa Barbara",
   "start_utc": "2026-11-30T23:30:00Z",
   "series": "GRADUATE",
   "location": "North Hall 2111",
   "speaker": "Xinlu Zhao, University of California, Santa Barbara",
-  "talk_title": "“Candidate AI Assistance in Job Interviews: Recruiter Judgment and Matching Quality”",
+  "talk_title": "“ Candidate AI Assistance in Job Interviews: Recruiter Judgment and Hiring Recommendations”",
   "hosted_by": [],
   "bio": "Xinlu Zhao is a Ph.D. student in Economics at the University of California, Santa Barbara, where she is advised by Peter Kuhn (chair), Mitchell Hoffman, and Daniel Martin. Her research focuses on AI and labor markets, personnel economics, and behavioral economics. Her current research uses randomized experiments with professional recruiters to study how real-time AI interview assistance affects recruiters & evaluations, the accuracy of their judgments of candidate ability, and which candidates they select. Xinlu holds an M.S. in Applied Economics and Econometrics from the University of Southern California and a B.A. in International Economics and Trade from Beijing Foreign Studies University. At UCSB, she teaches as a Teaching Associate for Statistics for Economics and was a 2025 Healthy Communities Project Fellow.",
-  "abstract": "Generative AI tools can now suggest answers to job candidates in real time during interviews. Such assistance may help candidates show what they know, but it may also make interview performance less informative about their underlying ability. This paper studies how real-time AI assistance shapes recruiters & judgments, combining a pilot experiment with the design of a larger second round. In the pilot, 24 undergraduate candidates completed an unaided written job task and then interviewed with one of four professional recruiters, who were not told that the study concerned AI. Within grade point average (GPA) strata, candidates were randomly assigned to interview with or without a real-time AI assistant, and recruiters predicted each candidate's task score before and after the interview. Candidates with AI access received interview ratings 1.25 control-group standard deviations higher. Recruiters revised their predictions upward for AI-access candidates and downward for control candidates, while the interview improved prediction accuracy by similar amounts in both groups. The second round extends the design to selection: each recruiter interviews ten candidates, half of whom receive AI access within pairs matched on a pre-assignment task score, and ranks them for three positions. It estimates whether AI access raises candidates' ranks at a given task score and whether it changes how closely rankings track unaided task performance, the two channels through which AI assistance can affect matching quality. JEL classification codes: C93, D82, D83, J24, M51 Keywords: candidate AI assistance; interviews; recruiter learning; work samples; matching quality",
+  "abstract": "Generative artificial intelligence (AI) tools can now suggest answers to job candidates in real time during interviews. Such assistance may help candidates show what they know, or it may make interview performance less informative about their underlying ability. This paper studies how real-time AI assistance shapes recruiters’ judgments, combining a pilot with a proposed experiment. In the pilot, undergraduate candidates were randomly assigned to interview with or without an AI assistant, and the 24 who completed the study each did an unaided written job task before the interview. Four professional recruiters, who were not told that the study concerned AI, predicted each candidate’s task score before and after the interview. Candidates with AI access received interview ratings 1.25 control-group standard deviations higher. Recruiters revised their predictions upward for AI-access candidates and downward for control candidates, while prediction accuracy improved by similar amounts in both groups. In the proposed experiment, each recruiter interviews ten candidates, half of whom receive AI access within pairs matched on a pre-assignment task score. The experiment estimates whether, at a given task score, AI access raises a candidate’s rank in the recruiter’s predicted task scores and in the recruiter’s hiring recommendations. JEL classification codes: C93, D82, D83, J24, M51 Keywords: candidate AI assistance; interviews; recruiter learning; work samples; hiring recommendations",
   "minutes": 90,
-  "seq": 1,
-  "content_hash": "271b00150e6dbe73"
+  "seq": 2,
+  "content_hash": "040a260871e98fb0"
  },
  {
   "url": "https://econ.ucsb.edu/events/all/2026/advancement-candidacy-presentation-wealth-inequality-structural-access-kyle-araki",
