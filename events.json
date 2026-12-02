@@ -750,6 +750,21 @@
   "content_hash": "c15052547038f418"
  },
  {
+  "url": "https://econ.ucsb.edu/events/all/2027/tec-seminar-kirby-nielsen-cal-tech",
+  "title": "TEC Seminar: Kirby Nielsen, Cal Tech",
+  "start_utc": "2027-01-26T20:30:00Z",
+  "series": "TEC",
+  "location": "North Hall 2111",
+  "speaker": "Kirby Nielsen, CalTech",
+  "talk_title": "",
+  "hosted_by": [],
+  "bio": "",
+  "abstract": "",
+  "minutes": 90,
+  "seq": 0,
+  "content_hash": "9b9ea4ee63d80c35"
+ },
+ {
   "url": "https://econ.ucsb.edu/events/all/2027/care-seminar-eric-chyn-university-texas-austin",
   "title": "CARE Seminar: Eric Chyn, University of Texas at Austin",
   "start_utc": "2027-02-03T23:30:00Z",
