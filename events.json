@@ -690,15 +690,15 @@
   "series": "MACRO",
   "location": "North Hall 2111",
   "speaker": "Yang Gao, University of Auckland",
-  "talk_title": "",
+  "talk_title": "\"Second-Best Climate Policies with Realistic Transition Dynamics\"",
   "hosted_by": [
    "Yueyuan Ma"
   ],
   "bio": "Yang Gao is a lecturer in the Department of Economics at the University of Auckland Business School, New Zealand. She holds a Ph.D. in Economics from the University of California, Santa Barbara. Her research interests lie in macroeconomics, environmental economics, and energy economics, with related interests in firm dynamics and finance. Her current work studies the macroeconomic and welfare implications of climate change and climate and energy policies, with a particular focus on how market frictions shape policy outcomes. Her work combines quantitative macroeconomic modeling with econometric analyses of micro- and macro-level data and theoretical analysis.",
-  "abstract": "",
+  "abstract": "We examine the environmental and economic impacts of optimal and second-best climate policies in a macroeconomic model. The model is calibrated to match the dynamics of energy use and energy prices observed in aggregate data. The data suggest that substitution between different fossil sources and improvements in energy efficiency are particularly important margins for reducing emissions, while substitution between clean and fossil energy plays a smaller role. Compared with carbon taxes, therefore, clean energy subsidies and clean energy intensity standards require much greater reductions in consumption in order to achieve a fixed emissions reduction target. Emissions intensity standards, however, are only mildly more costly than carbon taxes.",
   "minutes": 90,
-  "seq": 0,
-  "content_hash": "dac9dd43c61d5214"
+  "seq": 1,
+  "content_hash": "d7efd3d0b3a34bec"
  },
  {
   "url": "https://econ.ucsb.edu/events/all/2027/amel-reetika-sindhi-university-california-santa-barbara",
