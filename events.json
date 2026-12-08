@@ -722,15 +722,15 @@
   "series": "CARE",
   "location": "North Hall 2111",
   "speaker": "Yana Gallen, University of Chicago",
-  "talk_title": "",
+  "talk_title": "\"Remote Work as Childcare: Implications for Parental Earnings”",
   "hosted_by": [
    "Heather Royer"
   ],
   "bio": "I am a labor economist studying why gender gaps in earnings persist despite decades of progress in women's education and labor force participation. My research highlights parenthood as a central source of these gaps. I study how children shape women's careers before and after birth, including how pregnancy timing, workplace flexibility, childcare, and career advice affect earnings, employment, and career progression.",
-  "abstract": "",
+  "abstract": "Remote work breaks the physical tie between workers and workplaces, allowing parents to combine childcare and work time. If child-related demands constrain parents’ work hours, remote work may relax those constraints. To understand the net effect of the opportunity to work remotely on parental earnings, we link firm remote-work policies to administrative tax records. We find that, on average, remote work has no impact on the relative earnings of mothers compared to non-mothers or fathers compared to non-fathers. For mothers, the effects of remote work on earnings follow a u-shape, with the largest negative effects for primary-school-age children. To understand why remote work does not raise the relative earnings of parents, we study the childcare arrangements of households. Using newly available administrative tax records on childcare arrangements in the United States, we document that parental use of paid childcare has fallen by roughly 10 percent since remote work became widespread. Mothers employed at remote-work firms are significantly less likely to use paid childcare than comparable mothers employed at in-person firms. A decomposition shows that mothers’ access to remote work accounts for more than half of the aggregate decline in use of paid childcare, outweighing other observed factors such as fathers’ characteristics, universal pre-K expansions, grandparental caregiving, platform work, and childcare-sector supply conditions. Together, the findings suggest that while remote work has the potential to ease work-family constraints and has coincided with historically high maternal employment, it also encourages parents to substitute away from paid childcare, limiting gains in mothers’ earnings.",
   "minutes": 90,
-  "seq": 2,
-  "content_hash": "b89ca41f2ff1f002"
+  "seq": 3,
+  "content_hash": "b485481878bb782a"
  },
  {
   "url": "https://econ.ucsb.edu/events/all/2027/macro-seminar-jeremy-greenwood-university-pennsylvania",
@@ -916,7 +916,7 @@
  {
   "url": "https://econ.ucsb.edu/events/all/2027/care-seminar-audrey-guo-santa-clara-university",
   "title": "CARE Seminar: Audrey Guo, Santa Clara University",
-  "start_utc": "2027-04-07T22:30:00Z",
+  "start_utc": "2027-04-14T22:30:00Z",
   "series": "CARE",
   "location": "North Hall 2111",
   "speaker": "Audrey Guo, Santa Clara University",
@@ -927,8 +927,8 @@
   "bio": "My research interests include Public, Labor, and Health economics, with a focus on social insurance and firm responses to taxation. I received my PhD in Economics from Stanford University, and joined Santa Clara University as an Assistant Professor of Economics in Fall 2019.",
   "abstract": "",
   "minutes": 90,
-  "seq": 2,
-  "content_hash": "5e628a56685f3593"
+  "seq": 3,
+  "content_hash": "d0819082552daf17"
  },
  {
   "url": "https://econ.ucsb.edu/events/all/2027/tec-seminar-francesco-fabbri-uc-berkeley",
